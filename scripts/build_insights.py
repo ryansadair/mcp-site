@@ -41,12 +41,12 @@ page = f"""<!DOCTYPE html>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Insights | Martin Capital Partners</title>
-<meta name="description" content="Martin Capital Partners' quarterly Point of View letters — {len(letters)} letters on dividends, durability, and risk, written continuously since 2010.">
+<meta name="description" content="Martin Capital Partners' quarterly Point of View letters — {len(letters)} letters on dividends, durability, and risk, dating back to 2010.">
 <link rel="canonical" href="https://www.martincp.com/insights">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Martin Capital Partners">
 <meta property="og:title" content="Insights | Martin Capital Partners">
-<meta property="og:description" content="Martin Capital Partners' quarterly Point of View letters on dividends, durability, and risk, written continuously since 2010.">
+<meta property="og:description" content="Martin Capital Partners' quarterly Point of View letters on dividends, durability, and risk, dating back to 2010.">
 <meta property="og:url" content="https://www.martincp.com/insights">
 <meta property="og:image" content="https://www.martincp.com/assets/hero.jpg">
 <meta name="twitter:card" content="summary_large_image">
