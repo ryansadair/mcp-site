@@ -267,7 +267,10 @@ footer.site .copyright{font-size:12px;margin-top:4px}
   color:var(--gold);margin-top:6px;
 }
 .gold-rule{width:44px;height:2px;background:var(--gold);margin:18px 0 20px}
-.bio-stats{font-size:15px;margin-bottom:18px}
+/* dot separator sits in each item's left padding; the clip hides it at the start of a line, so it never dangles when the items wrap */
+.bio-stats{font-size:15px;margin-bottom:18px;display:flex;flex-wrap:wrap;margin-left:-24px;clip-path:inset(0 0 0 24px)}
+.bio-stats span{position:relative;padding-left:24px;white-space:nowrap}
+.bio-stats span::before{content:"\00b7";position:absolute;left:0;width:24px;text-align:center}
 .bio-stats strong{font-weight:700}
 .bio-line{font-size:14px;line-height:1.55;margin-bottom:10px}
 .bio-line span{
